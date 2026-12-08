@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=180&section=header&text=alxzyc&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Game%20Developer&descAlignY=60&descSize=17" width="100%" />
 
 <a href="https://alvzdev-port.vercel.app/">
-  <img src="https://img.shields.io/badge/🌐_MEU_PORTFÓLIO-6C63FF?style=for-the-badge" alt="Meu portfólio" />
+  <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-6C63FF?style=for-the-badge" alt="My portfolio" />
 </a>
 <a href="https://github.com/alxzyc">
   <img src="https://img.shields.io/badge/GitHub-alxzyc-181717?style=for-the-badge&logo=github" alt="GitHub" />
@@ -11,71 +11,71 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=Transformando+ideias+em+c%C3%B3digo.;Desenvolvimento+Web+e+Full+Stack.;Criando+experi%C3%AAncias+com+Luau.;Sempre+aprendendo%2C+sempre+construindo." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=Turning+ideas+into+code.;Web+Development+and+Full+Stack.;Building+experiences+with+Luau.;Always+learning%2C+always+building." alt="Typing SVG" />
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About me
 
-Olá! Sou **alxzyc**, desenvolvedor apaixonado por tecnologia, programação e criação de projetos digitais.
+Hi! I'm **alxzyc**, a developer passionate about technology, programming, and building digital projects.
 
-Gosto de transformar ideias em aplicações funcionais, explorar novas tecnologias e entender como as coisas funcionam por trás do código.
+I enjoy turning ideas into functional applications, exploring new technologies, and understanding how things work under the hood.
 
-- 🚀 **Foco:** desenvolvimento web e criação de aplicações.
-- 🧩 **Também desenvolvo:** sistemas e jogos com Luau para Roblox.
-- 🌱 **Atualmente aprendendo:** Java, Spring Boot e hardware com Arduino.
-- 🛠️ **Interesses:** interfaces, APIs, bancos de dados, automação e ferramentas para desenvolvedores.
-- 🎯 **Objetivo:** evoluir constantemente e construir projetos úteis, bem estruturados e com personalidade.
+- 🚀 **Focus:** web development and application building.
+- 🧩 **Also building:** systems and games with Luau for Roblox.
+- 🌱 **Currently learning:** Java, Spring Boot, and hardware with Arduino.
+- 🛠️ **Interests:** interfaces, APIs, databases, automation, and developer tools.
+- 🎯 **Goal:** keep growing and build useful, well-structured projects with personality.
 
-> 💡 Acredito que programar vai além de escrever código: é encontrar soluções para problemas reais.
+> 💡 I believe programming is more than writing code: it's about finding solutions to real problems.
 
 ---
 
-## 🧰 Tecnologias e ferramentas
+## 🧰 Technologies & Tools
 
 <div align="center">
 
 ### Front-end
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite" alt="Tecnologias de front-end" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite" alt="Front-end technologies" />
 
-### Back-end e Automação
+### Back-end & Automation
 
-<img src="https://skillicons.dev/icons?i=nodejs,python" alt="Tecnologias de back-end e automação" />
+<img src="https://skillicons.dev/icons?i=nodejs,python" alt="Back-end and automation technologies" />
 
-### Banco de dados e ferramentas
+### Databases & Tools
 
-<img src="https://skillicons.dev/icons?i=supabase,git,github,vscode" alt="Banco de dados e ferramentas" />
+<img src="https://skillicons.dev/icons?i=supabase,git,github,vscode" alt="Databases and tools" />
 
 ### Game Development
 
-<img src="https://skillicons.dev/icons?i=lua,robloxstudio" alt="Desenvolvimento de jogos" />
+<img src="https://skillicons.dev/icons?i=lua,robloxstudio" alt="Game development tools" />
 
-### 📚 Em aprendizado
+### 📚 Learning
 
-<img src="https://skillicons.dev/icons?i=java,spring,arduino" alt="Java, Spring Boot e Arduino" />
+<img src="https://skillicons.dev/icons?i=java,spring,arduino" alt="Java, Spring Boot and Arduino" />
 
 </div>
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Featured Projects
 
 <div align="center">
 
 <a href="https://alvzdev-port.vercel.app/">
-  <img src="https://img.shields.io/badge/🌐_Portfólio-Confira_meus_projetos-6C63FF?style=for-the-badge" alt="Confira meu portfólio" />
+  <img src="https://img.shields.io/badge/🌐_Portfolio-Check_out_my_projects-6C63FF?style=for-the-badge" alt="Check out my portfolio" />
 </a>
 
 </div>
 
-Confira meu [portfólio pessoal](https://alvzdev-port.vercel.app/) para conhecer meus projetos e experiências.
+Check out my [personal portfolio](https://alvzdev-port.vercel.app/) to see my projects and experience.
 
 <!--
-Adicione aqui seus repositórios mais importantes usando os cards abaixo.
-Substitua USER e REPOSITORY pelos dados reais de cada projeto.
+Add your most important repositories here using the cards below.
+Replace USER and REPOSITORY with the real values for each project.
 
 <a href="https://github.com/USER/REPOSITORY">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=USER&repo=REPOSITORY&theme=tokyonight&hide_border=true" />
@@ -88,26 +88,25 @@ Substitua USER e REPOSITORY pelos dados reais de cada projeto.
 
 <div align="center">
 
-<!-- Cards gerados pelo workflow .github/workflows/profile-summary-cards.yml -->
-<img width="49%" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="Estatísticas do GitHub" />
-<img width="49%" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens mais utilizadas" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=alxzyc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alxzyc&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=alxzyc&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=alxzyc&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
 </div>
 
 ---
 
-## 🎓 Formação
+## 🎓 Education
 
-- 🎓 Análise e Desenvolvimento de Sistemas — Estácio (em andamento)
-- 💻 Programação e lógica de programação — Code.org
+- 🎓 Systems Analysis and Development — Estácio (in progress)
+- 💻 Programming and logic — Code.org
 
 ---
 
-## 🌐 Vamos nos conectar?
+## 🌐 Let's connect!
 
 <div align="center">
 
@@ -123,10 +122,10 @@ Substitua USER e REPOSITORY pelos dados reais de cada projeto.
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=alxzyc&color=6C63FF&style=flat-square&label=Visualizações+do+perfil" alt="Visualizações do perfil" />
+<img src="https://komarev.com/ghpvc/?username=alxzyc&color=6C63FF&style=flat-square&label=Profile+views" alt="Profile views" />
 
 <br/><br/>
 
-*"Grandes projetos começam com curiosidade, consistência e algumas linhas de código."*
+*"Great projects start with curiosity, consistency, and a few lines of code."*
 
 </div>
