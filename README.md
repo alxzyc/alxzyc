@@ -3,12 +3,17 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=180&section=header&text=alxzyc&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Game%20Developer&descAlignY=55&descSize=18" width="100%" />
 
+
+
+
 <a href="https://alvzdev-port.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="https://github.com/alxzyc">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
+
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=600&lines=Turning+ideas+into+code.;Web+Development+and+Full+Stack.;Building+experiences+with+Luau.;Always+learning%2C+always+building." />
 
