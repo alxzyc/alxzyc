@@ -88,8 +88,8 @@ Replace USER and REPOSITORY with the real values for each project.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=alxzyc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alxzyc&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img width="49%" src="https://github-readme-stats-seven-eosin-85.vercel.app/api?username=alxzyc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats-seven-eosin-85.vercel.app/api/top-langs/?username=alxzyc&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
 <br/>
 
