@@ -122,7 +122,7 @@ Replace USER and REPOSITORY with the real values for each project.
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=alxzyc&color=6C63FF&style=flat-square&label=Profile+views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=alxzyc&color=6C63FF&style=flat-square&label=Visualizações+do+perfil" alt="Visualizações do perfil" />
 
 <br/><br/>
 
