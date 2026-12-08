@@ -59,7 +59,7 @@ I'm a developer passionate about technology and building digital experiences.
   <img src="https://img.shields.io/badge/Personal%20Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
-<a href="[https://alchemisrpg-main.vercel.app/]">
+<a href="https://alchemisrpg-main.vercel.app/">
   <img src="https://img.shields.io/badge/alchemist%20RPG-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
